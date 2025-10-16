@@ -1,0 +1,173 @@
+.about-section {
+  padding: 80px 120px;
+  background-color: #fff;
+  text-align: center;
+}
+
+/* === ABOUT US Badge === */
+.about-badge {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 2px solid #f7931e;
+  background-color: rgba(247, 147, 30, 0.1);
+  color: #f7931e;
+  font-weight: 600;
+  font-size: 1.2rem;
+  border-radius: 40px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.about-heading {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  line-height: 1.4;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  text-align: left;
+  flex-wrap: wrap;
+}
+
+.about-image img {
+  width: 520px;
+  max-width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.about-text {
+  max-width: 650px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: justify;
+  color: #333;
+}
+
+/* === Vision/Mission Section === */
+.profile-section {
+  text-align: center;
+  padding: 60px 40px;
+  background: #f9f9f9;
+  border-radius: 12px;
+}
+
+/* Custom badge for Vision/Mission */
+.vision-badge {
+  display: inline-block;
+  padding: 10px 28px;
+  border: 2px solid #ff7b00;
+  background-color: rgba(255, 123, 0, 0.1);
+  color: #ff7b00;
+  font-weight: 600;
+  font-size: 1.2rem;
+  border-radius: 40px;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.profile-subtext {
+  font-size: 20px;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 40px;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  justify-items: center;
+}
+
+.profile-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 25px;
+  max-width: 500px;
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-img-container {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.profile-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover img {
+  transform: scale(1.05);
+}
+
+.profile-card h3 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #f7931e;
+}
+
+.profile-card p {
+  font-size: 18px;
+  text-align: justify;
+  color: #555;
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+.profile-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* === Responsive === */
+@media (max-width: 992px) {
+  .about-section {
+    padding: 60px 40px;
+  }
+
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-text {
+    text-align: left;
+    margin-top: 20px;
+  }
+
+  .about-heading {
+    font-size: 2rem;
+  }
+
+  .about-image img {
+    width: 100%;
+    max-width: 650px;
+  }
+
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-card {
+    max-width: 100%;
+  }
+}

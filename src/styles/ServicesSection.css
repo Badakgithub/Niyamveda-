@@ -1,0 +1,95 @@
+
+.nv-services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 20px;
+}
+
+.nv-service-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  height: 100%; /* full height in grid cell */
+  position: relative;
+}
+
+.nv-service-card::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 0;
+  background: linear-gradient(0deg, orange 0%, #ffb347 100%);
+  transition: height 0.4s ease;
+  z-index: 0;
+  opacity: 0.8;
+}
+
+.nv-service-card:hover {
+  transform: translateY(-5px);
+}
+
+.nv-service-card:hover::after {
+  height: 100%;
+}
+
+.nv-service-card-body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  height: 100%;
+}
+
+.nv-service-card-img {
+  width: 100%;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nv-service-card-img img {
+  max-height: 120px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.nv-service-card:hover .nv-service-card-img img {
+  transform: scale(1.1);
+}
+
+.nv-service-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+  transition: color 0.3s ease;
+  margin-top: 10px;
+}
+
+.nv-service-card:hover .nv-service-card-title {
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .nv-services-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row on tablet */
+  }
+}
+
+@media (max-width: 768px) {
+  .nv-services-grid {
+    grid-template-columns: 1fr; /* 1 card per row on mobile */
+  }
+}
